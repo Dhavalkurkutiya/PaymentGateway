@@ -1,0 +1,14 @@
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\bin\Debug\net10.0\PaymentGateway.exe
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\bin\Debug\net10.0\PaymentGateway.deps.json
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\bin\Debug\net10.0\PaymentGateway.runtimeconfig.json
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\bin\Debug\net10.0\PaymentGateway.dll
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\bin\Debug\net10.0\PaymentGateway.pdb
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\obj\Debug\net10.0\PaymentGateway.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\obj\Debug\net10.0\PaymentGateway.AssemblyInfoInputs.cache
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\obj\Debug\net10.0\PaymentGateway.AssemblyInfo.cs
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\obj\Debug\net10.0\PaymentGateway.csproj.CoreCompileInputs.cache
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\obj\Debug\net10.0\PaymentGateway.dll
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\obj\Debug\net10.0\refint\PaymentGateway.dll
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\obj\Debug\net10.0\PaymentGateway.pdb
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\obj\Debug\net10.0\PaymentGateway.genruntimeconfig.cache
+C:\Users\DhavalKurkutiya\source\repos\PaymentGateway\PaymentGateway\obj\Debug\net10.0\ref\PaymentGateway.dll
